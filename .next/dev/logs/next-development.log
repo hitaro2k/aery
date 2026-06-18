@@ -1,0 +1,10 @@
+{"timestamp":"00:00:00.558","source":"Server","level":"LOG","message":""}
+{"timestamp":"00:01:10.761","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:01:10.774","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:02:03.747","source":"Server","level":"LOG","message":"✓ Compiled in 89ms"}
+{"timestamp":"00:02:03.824","source":"Server","level":"LOG","message":"✓ Compiled in 38ms"}
+{"timestamp":"00:02:03.885","source":"Server","level":"LOG","message":"✓ Compiled in 36ms"}
+{"timestamp":"00:02:03.964","source":"Server","level":"LOG","message":"✓ Compiled in 35ms"}
+{"timestamp":"00:02:34.664","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:02:37.993","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:03:52.637","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}

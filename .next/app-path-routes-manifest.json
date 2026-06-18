@@ -1,0 +1,10 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/api/analyze-clothing/route": "/api/analyze-clothing",
+  "/api/outfit-products/route": "/api/outfit-products",
+  "/api/try-on/route": "/api/try-on",
+  "/apple-icon.png/route": "/apple-icon.png",
+  "/icon.png/route": "/icon.png",
+  "/page": "/"
+}

@@ -1,0 +1,5 @@
+2026/06/16-16:39:06.271 2b94 Creating DB C:\Aery\.edge-verify\Default\EdgeCoupons/coupons_data.db since it was missing.
+2026/06/16-16:39:06.275 2b94 Reusing MANIFEST C:\Aery\.edge-verify\Default\EdgeCoupons/coupons_data.db/MANIFEST-000001
+2026/06/16-16:39:06.363 61c4 Level-0 table #5: started
+2026/06/16-16:39:06.365 61c4 Level-0 table #5: 682673 bytes OK
+2026/06/16-16:39:06.367 61c4 Delete type=0 #3

@@ -1,0 +1,5 @@
+2026/06/16-16:20:29.811 72a0 Creating DB C:\Aery\.edge-profile\Default\Session Storage since it was missing.
+2026/06/16-16:20:29.819 72a0 Reusing MANIFEST C:\Aery\.edge-profile\Default\Session Storage/MANIFEST-000001
+2026/06/16-16:22:15.026 7578 Level-0 table #5: started
+2026/06/16-16:22:15.029 7578 Level-0 table #5: 47951 bytes OK
+2026/06/16-16:22:15.030 7578 Delete type=0 #3

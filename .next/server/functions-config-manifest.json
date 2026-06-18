@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "functions": {
+    "/api/analyze-clothing": {
+      "maxDuration": 30
+    },
+    "/api/outfit-products": {
+      "maxDuration": 30
+    },
+    "/api/try-on": {
+      "maxDuration": 60
+    }
+  }
+}

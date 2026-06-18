@@ -1,0 +1,21 @@
+
+> aery@0.1.0 dev
+> next dev --port 3001 --hostname 127.0.0.1
+
+▲ Next.js 16.2.9 (Turbopack)
+- Local:         http://127.0.0.1:3001
+- Network:       http://127.0.0.1:3001
+✓ Ready in 266ms
+
+ GET / 200 in 1324ms (next.js: 1046ms, application-code: 278ms)
+ GET / 200 in 410ms (next.js: 4ms, application-code: 406ms)
+ GET / 200 in 243ms (next.js: 10ms, application-code: 233ms)
+✓ Compiled in 89ms
+✓ Compiled in 38ms
+✓ Compiled in 36ms
+✓ Compiled in 35ms
+ GET / 200 in 243ms (next.js: 26ms, application-code: 217ms)
+ GET / 200 in 144ms (next.js: 3ms, application-code: 141ms)
+ GET / 200 in 90ms (next.js: 2ms, application-code: 87ms)
+ GET / 200 in 118ms (next.js: 2ms, application-code: 115ms)
+[?25h

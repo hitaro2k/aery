@@ -1,0 +1,701 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  min-height: 100vh;
+  background: #05070d;
+  color: #f8fbff;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: rgba(95, 179, 255, 0.32);
+}
+
+.aery-scrollless {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.aery-scrollless::-webkit-scrollbar {
+  display: none;
+}
+
+@keyframes aeryPulse {
+  0%,
+  100% {
+    opacity: 0.35;
+    transform: scale(0.92);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.08);
+  }
+}
+
+@keyframes aerySlotPulse {
+  0%,
+  100% {
+    border-color: rgba(255, 255, 255, 0.16);
+    box-shadow: inset 0 0 0 1px rgba(132, 210, 255, 0.02);
+  }
+  48% {
+    border-color: rgba(172, 222, 255, 0.34);
+    box-shadow: inset 0 0 34px rgba(132, 210, 255, 0.07);
+  }
+}
+
+@keyframes aeryShutterSignal {
+  0%,
+  100% {
+    transform: scale(1);
+    box-shadow: 0 24px 70px rgba(0, 0, 0, 0.48), 0 0 0 0 rgba(255, 255, 255, 0);
+  }
+  52% {
+    transform: scale(1.018);
+    box-shadow: 0 24px 70px rgba(0, 0, 0, 0.48), 0 0 0 8px rgba(255, 255, 255, 0.055);
+  }
+}
+
+@keyframes aerySpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes aeryStep {
+  0%,
+  100% {
+    border-color: rgba(255, 255, 255, 0.1);
+    transform: translateY(0);
+  }
+  45% {
+    border-color: rgba(156, 210, 255, 0.34);
+    transform: translateY(-2px);
+  }
+}
+
+@keyframes aeryScan {
+  0%,
+  100% {
+    transform: translateY(-150px);
+    opacity: 0;
+  }
+  12%,
+  88% {
+    opacity: 1;
+  }
+  50% {
+    transform: translateY(150px);
+  }
+}
+
+@keyframes aeryFloat {
+  0%,
+  100% {
+    transform: translateY(0) rotate(-1deg) scale(1);
+  }
+  50% {
+    transform: translateY(-13px) rotate(1deg) scale(1.025);
+  }
+}
+
+@keyframes aeryWave {
+  0%,
+  100% {
+    transform: translateX(-18%) skewX(-8deg);
+    opacity: 0.28;
+  }
+  50% {
+    transform: translateX(18%) skewX(8deg);
+    opacity: 0.58;
+  }
+}
+
+@keyframes aeryCloth {
+  0%,
+  100% {
+    transform: perspective(900px) rotateX(0deg) rotateY(-1.2deg) scaleX(1);
+    filter: saturate(1) contrast(1);
+  }
+  35% {
+    transform: perspective(900px) rotateX(1.2deg) rotateY(1deg) scaleX(0.992);
+    filter: saturate(1.04) contrast(1.04);
+  }
+  68% {
+    transform: perspective(900px) rotateX(-0.8deg) rotateY(1.6deg) scaleX(1.006);
+    filter: saturate(0.98) contrast(1.02);
+  }
+}
+
+@keyframes aeryGuideIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes aeryGuideFloat {
+  0%,
+  100% {
+    transform: translateY(0) rotate(-1deg) scale(1);
+  }
+  45% {
+    transform: translateY(-16px) rotate(1.2deg) scale(1.02);
+  }
+  70% {
+    transform: translateY(6px) rotate(-0.4deg) scale(0.995);
+  }
+}
+
+@keyframes aeryFlowItem {
+  0%,
+  24% {
+    opacity: 1;
+    transform: translate(-50%, 0) scale(1) rotate(-1deg);
+  }
+  34%,
+  100% {
+    opacity: 0;
+    transform: translate(-50%, 18px) scale(0.9) rotate(1deg);
+  }
+}
+
+@keyframes aeryFlowFit {
+  0%,
+  28% {
+    opacity: 0;
+    transform: translateY(28px) scale(0.96);
+    filter: blur(8px);
+  }
+  42%,
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    filter: blur(0);
+  }
+}
+
+@keyframes aeryFlowProgress {
+  0% {
+    width: 0;
+    opacity: 0.4;
+  }
+  16%,
+  28% {
+    width: 100%;
+    opacity: 1;
+  }
+  34%,
+  100% {
+    width: 100%;
+    opacity: 0.2;
+  }
+}
+
+@keyframes aeryFlowCaption {
+  0%,
+  27% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  33%,
+  62% {
+    opacity: 0.72;
+    transform: translateY(-1px);
+  }
+  68%,
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes aeryBuildBase {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes aeryScorePop {
+  0%,
+  100% {
+    transform: translateY(0) scale(1);
+    opacity: 0.92;
+  }
+  42% {
+    transform: translateY(-3px) scale(1.08);
+    opacity: 1;
+  }
+}
+
+@keyframes aeryPresetLook {
+  0%,
+  100% {
+    transform: translateX(0) scale(1);
+    filter: saturate(1) contrast(1);
+  }
+  28% {
+    transform: translateX(-5px) scale(1.018);
+    filter: saturate(1.08) contrast(1.04);
+  }
+  55% {
+    transform: translateX(5px) scale(1.012);
+    filter: saturate(0.9) contrast(1.08);
+  }
+  78% {
+    transform: translateX(0) scale(1.025);
+    filter: saturate(1.12) contrast(1.02);
+  }
+}
+
+@keyframes aeryPresetChip {
+  0%,
+  100% {
+    background: rgba(0, 0, 0, 0.56);
+    color: rgba(255, 255, 255, 0.62);
+    transform: translateY(0);
+  }
+  42%,
+  58% {
+    background: rgba(255, 255, 255, 0.95);
+    color: rgba(0, 0, 0, 0.95);
+    transform: translateY(-2px);
+  }
+}
+
+@keyframes aeryModelSpin {
+  0%,
+  100% {
+    transform: rotateY(-10deg) translateX(-4px) scale(1);
+  }
+  50% {
+    transform: rotateY(10deg) translateX(4px) scale(1.025);
+  }
+}
+
+@keyframes aerySceneSwap {
+  0%,
+  100% {
+    transform: scale(1);
+    filter: hue-rotate(0deg) saturate(0.9) brightness(0.82);
+  }
+  38% {
+    transform: scale(1.04);
+    filter: hue-rotate(12deg) saturate(1.05) brightness(0.9);
+  }
+  72% {
+    transform: scale(1.02);
+    filter: hue-rotate(-14deg) saturate(1.16) brightness(0.78);
+  }
+}
+
+@keyframes aeryWardrobeDrop {
+  0%,
+  100% {
+    opacity: 0.58;
+    transform: translateY(8px) scale(0.98);
+  }
+  28%,
+  70% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes aeryLookModel {
+  0%,
+  19% {
+    background-position: 0% 50%;
+  }
+  25%,
+  44% {
+    background-position: 33.333% 50%;
+  }
+  50%,
+  69% {
+    background-position: 66.666% 50%;
+  }
+  75%,
+  100% {
+    background-position: 100% 50%;
+  }
+}
+
+@keyframes aeryLookTeeFly {
+  0%,
+  20% {
+    opacity: 0;
+    transform: translate(-32px, 12px) rotate(-8deg) scale(0.86);
+  }
+  24%,
+  36% {
+    opacity: 1;
+    transform: translate(145px, 160px) rotate(1deg) scale(1.15);
+  }
+  42%,
+  100% {
+    opacity: 0;
+    transform: translate(182px, 185px) rotate(0deg) scale(0.72);
+  }
+}
+
+@keyframes aeryLookPantsFly {
+  0%,
+  44% {
+    opacity: 0;
+    transform: translate(34px, 8px) rotate(8deg) scale(0.82);
+  }
+  50%,
+  62% {
+    opacity: 1;
+    transform: translate(-170px, 176px) rotate(-2deg) scale(1);
+  }
+  69%,
+  100% {
+    opacity: 0;
+    transform: translate(-205px, 210px) rotate(0deg) scale(0.72);
+  }
+}
+
+@keyframes aeryLookCapFly {
+  0%,
+  68% {
+    opacity: 0;
+    transform: translate(18px, -16px) rotate(10deg) scale(0.84);
+  }
+  74%,
+  86% {
+    opacity: 1;
+    transform: translate(-185px, 70px) rotate(-3deg) scale(1);
+  }
+  93%,
+  100% {
+    opacity: 0;
+    transform: translate(-210px, 92px) rotate(0deg) scale(0.72);
+  }
+}
+
+@keyframes aeryLookCardOne {
+  0%,
+  15% {
+    opacity: 0;
+    transform: translateY(22px) scale(0.92);
+  }
+  20%,
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes aeryLookCardTwo {
+  0%,
+  42% {
+    opacity: 0;
+    transform: translateX(26px) scale(0.92);
+  }
+  48%,
+  100% {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
+}
+
+@keyframes aeryLookCardThree {
+  0%,
+  66% {
+    opacity: 0;
+    transform: translateY(26px) scale(0.92);
+  }
+  72%,
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes aeryModelTimeline {
+  0%,
+  27% {
+    background-position: 0% 50%;
+  }
+  33%,
+  52% {
+    background-position: 33.333% 50%;
+  }
+  59%,
+  78% {
+    background-position: 66.666% 50%;
+  }
+  85%,
+  100% {
+    background-position: 100% 50%;
+  }
+}
+
+@keyframes aeryTimelineTee {
+  0%,
+  7% {
+    opacity: 0;
+    transform: translate(-40px, 22px) rotate(-8deg) scale(0.9);
+  }
+  14%,
+  26% {
+    opacity: 1;
+    transform: translate(72px, 112px) rotate(2deg) scale(1);
+  }
+  33%,
+  100% {
+    opacity: 0.52;
+    transform: translate(0, 0) rotate(0deg) scale(0.84);
+  }
+}
+
+@keyframes aeryTimelinePants {
+  0%,
+  38% {
+    opacity: 0;
+    transform: translate(35px, 10px) rotate(8deg) scale(0.9);
+  }
+  47%,
+  61% {
+    opacity: 1;
+    transform: translate(-88px, 110px) rotate(-2deg) scale(1);
+  }
+  69%,
+  100% {
+    opacity: 0.55;
+    transform: translate(0, 0) rotate(0deg) scale(0.86);
+  }
+}
+
+@keyframes aeryTimelineCap {
+  0%,
+  68% {
+    opacity: 0;
+    transform: translate(30px, -18px) rotate(8deg) scale(0.9);
+  }
+  78%,
+  91% {
+    opacity: 1;
+    transform: translate(-62px, 78px) rotate(-3deg) scale(1);
+  }
+  100% {
+    opacity: 0.62;
+    transform: translate(0, 0) rotate(0deg) scale(0.88);
+  }
+}
+
+@keyframes aeryTimelineBar {
+  from {
+    width: 0%;
+  }
+  to {
+    width: 100%;
+  }
+}
+
+.aery-video-card-tee {
+  animation: aeryVideoCardTee var(--aery-cycle, 6s) ease-in-out infinite;
+}
+
+.aery-video-card-pants {
+  animation: aeryVideoCardPants var(--aery-cycle, 6s) ease-in-out infinite;
+}
+
+.aery-video-card-cap {
+  animation: aeryVideoCardCap var(--aery-cycle, 6s) ease-in-out infinite;
+}
+
+@keyframes aeryVideoCardTee {
+  0%,
+  3% {
+    opacity: 0;
+    transform: translate(-18px, 14px) rotate(-6deg) scale(0.9);
+  }
+  8%,
+  27% {
+    opacity: 1;
+    transform: translate(72px, 44px) rotate(2deg) scale(1.04);
+  }
+  33%,
+  100% {
+    opacity: 0.38;
+    transform: translate(0, 0) rotate(0deg) scale(0.82);
+  }
+}
+
+@keyframes aeryVideoCardPants {
+  0%,
+  28% {
+    opacity: 0;
+    transform: translate(22px, 8px) rotate(7deg) scale(0.9);
+  }
+  34%,
+  56% {
+    opacity: 1;
+    transform: translate(-92px, 30px) rotate(-2deg) scale(1.02);
+  }
+  64%,
+  100% {
+    opacity: 0.4;
+    transform: translate(0, 0) rotate(0deg) scale(0.82);
+  }
+}
+
+@keyframes aeryVideoCardCap {
+  0%,
+  50% {
+    opacity: 0;
+    transform: translate(20px, -12px) rotate(8deg) scale(0.9);
+  }
+  58%,
+  82% {
+    opacity: 1;
+    transform: translate(-78px, 6px) rotate(-5deg) scale(1.02);
+  }
+  100% {
+    opacity: 0.4;
+    transform: translate(0, 0) rotate(0deg) scale(0.82);
+  }
+}
+
+@keyframes aeryBuildPants {
+  0%,
+  28% {
+    opacity: 0;
+    transform: translateY(6px) scale(1.01);
+  }
+  36%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes aeryBuildShoes {
+  0%,
+  58% {
+    opacity: 0;
+    transform: translateY(6px) scale(1.01);
+  }
+  68%,
+  94% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.02);
+  }
+}
+
+@keyframes aeryBuildBadgeOne {
+  0%,
+  27% {
+    border-color: rgba(255, 255, 255, 0.46);
+    background: rgba(255, 255, 255, 0.16);
+    color: rgba(255, 255, 255, 0.96);
+  }
+  36%,
+  100% {
+    border-color: rgba(255, 255, 255, 0.1);
+    background: rgba(0, 0, 0, 0.56);
+    color: rgba(255, 255, 255, 0.62);
+  }
+}
+
+@keyframes aeryBuildBadgeTwo {
+  0%,
+  31% {
+    border-color: rgba(255, 255, 255, 0.1);
+    background: rgba(0, 0, 0, 0.56);
+    color: rgba(255, 255, 255, 0.62);
+  }
+  39%,
+  60% {
+    border-color: rgba(255, 255, 255, 0.46);
+    background: rgba(255, 255, 255, 0.16);
+    color: rgba(255, 255, 255, 0.96);
+  }
+  68%,
+  100% {
+    border-color: rgba(255, 255, 255, 0.1);
+    background: rgba(0, 0, 0, 0.56);
+    color: rgba(255, 255, 255, 0.62);
+  }
+}
+
+@keyframes aeryBuildBadgeThree {
+  0%,
+  62% {
+    border-color: rgba(255, 255, 255, 0.1);
+    background: rgba(0, 0, 0, 0.56);
+    color: rgba(255, 255, 255, 0.62);
+  }
+  70%,
+  94% {
+    border-color: rgba(255, 255, 255, 0.46);
+    background: rgba(255, 255, 255, 0.16);
+    color: rgba(255, 255, 255, 0.96);
+  }
+}
+
+.aery-range {
+  appearance: none;
+  height: 28px;
+  cursor: pointer;
+  background: transparent;
+}
+
+.aery-range::-webkit-slider-runnable-track {
+  height: 6px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.26);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.14);
+}
+
+.aery-range::-webkit-slider-thumb {
+  appearance: none;
+  width: 28px;
+  height: 28px;
+  margin-top: -11px;
+  border: 2px solid rgba(255, 255, 255, 0.72);
+  border-radius: 999px;
+  background: #ffffff;
+  box-shadow: 0 12px 34px rgba(0, 0, 0, 0.38);
+}
+
+.aery-range::-moz-range-track {
+  height: 6px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.26);
+}
+
+.aery-range::-moz-range-thumb {
+  width: 28px;
+  height: 28px;
+  border: 2px solid rgba(255, 255, 255, 0.72);
+  border-radius: 999px;
+  background: #ffffff;
+  box-shadow: 0 12px 34px rgba(0, 0, 0, 0.38);
+}

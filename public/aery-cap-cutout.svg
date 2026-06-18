@@ -1,0 +1,29 @@
+<svg width="320" height="220" viewBox="0 0 320 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="capCrown" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(128 92) rotate(66) scale(118 92)">
+      <stop stop-color="#272727"/>
+      <stop offset="0.48" stop-color="#101010"/>
+      <stop offset="1" stop-color="#030303"/>
+    </radialGradient>
+    <linearGradient id="capBrim" x1="174" y1="121" x2="301" y2="142" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0d0d0d"/>
+      <stop offset="0.58" stop-color="#202020"/>
+      <stop offset="1" stop-color="#050505"/>
+    </linearGradient>
+    <filter id="shadow" x="15" y="20" width="290" height="175" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="20" stdDeviation="16" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+  <g filter="url(#shadow)">
+    <path d="M42 123C45 73 86 45 139 47C190 49 221 77 223 127C192 143 82 146 42 123Z" fill="url(#capCrown)"/>
+    <path d="M221 122C250 111 291 116 306 133C276 157 234 158 195 139C201 132 211 126 221 122Z" fill="url(#capBrim)"/>
+    <path d="M59 119C80 129 174 132 216 119" stroke="white" stroke-opacity="0.13" stroke-width="4" stroke-linecap="round"/>
+    <path d="M132 52C130 77 130 104 136 128" stroke="white" stroke-opacity="0.08" stroke-width="3" stroke-linecap="round"/>
+    <path d="M82 68C95 83 101 103 101 126" stroke="white" stroke-opacity="0.07" stroke-width="3" stroke-linecap="round"/>
+    <path d="M178 66C166 84 161 104 160 128" stroke="white" stroke-opacity="0.07" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="136" cy="98" r="25" stroke="white" stroke-width="7"/>
+    <path d="M119 111L137 80L157 112" stroke="white" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M128 114C137 105 148 105 157 114" stroke="white" stroke-width="7" stroke-linecap="round"/>
+    <path d="M170 78L176 90L188 96L176 101L170 114L164 101L152 96L164 90L170 78Z" fill="white"/>
+  </g>
+</svg>
